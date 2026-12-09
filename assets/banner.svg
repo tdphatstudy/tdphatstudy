@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 404" width="560" height="404" role="img" aria-labelledby="t d">
+  <title id="t">Tran Dai Phat — terminal profile</title>
+  <desc id="d">Animated retro terminal: a boot log listing TypeScript, Go, Ruby, Python, Vue, React, NestJS, FastAPI, Rails, PostgreSQL, Redis, BigQuery and AI coding agents; the name PHAT in gradient pixel letters; Tran Dai Phat, full-stack engineer with 3+ years, founding-team engineer at UCTalent in Ho Chi Minh City; a status bar showing UCTalent, SURF 2024 first prize and tdphat.io.vn.</desc>
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="pg" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="304" y2="0">
+      <stop offset="0" stop-color="#39ff7a"/>
+      <stop offset="0.55" stop-color="#7dffb6"/>
+      <stop offset="1" stop-color="#4de1ff"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity="0.22"/>
+    </pattern>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="60%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.55"/>
+    </radialGradient>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; font-size: 14px; white-space: pre; }
+      .g { fill: #39ff7a; }  .d { fill: #2a9d55; }  .a { fill: #ffb000; }
+      .c { fill: #4de1ff; }   .k { fill: #6b8f77; } .v { fill: #a78bfa; }
+      .p { fill: #ff79c6; }   .s { font-size: 12px; font-weight: 700; fill: #06100a; }
+      .glow { filter: url(#glow); }
+      .cursor { animation: blink 1.05s steps(1) infinite; }
+      @keyframes blink { 0%,50% { opacity: 1; } 50.01%,100% { opacity: 0; } }
+      @keyframes flicker { 0%,100% { opacity: .035; } 50% { opacity: .06; } }
+      .flick { animation: flicker 4s ease-in-out infinite; }
+      @keyframes ty1 { from { clip-path: inset(-8px 100% -8px -8px); } to { clip-path: inset(-8px -40px -8px -8px); } }
+      @keyframes ty2 { from { clip-path: inset(-8px 100% -8px -8px); } to { clip-path: inset(-8px -40px -8px -8px); } }
+      @keyframes ty3 { from { clip-path: inset(-8px 100% -8px -8px); } to { clip-path: inset(-8px -40px -8px -8px); } }
+      @keyframes ty4 { from { clip-path: inset(-8px 100% -8px -8px); } to { clip-path: inset(-8px -40px -8px -8px); } }
+      @keyframes ty5 { from { clip-path: inset(-8px 100% -8px -8px); } to { clip-path: inset(-8px -40px -8px -8px); } }
+      @keyframes px0 { 0% { opacity: 0; } 30% { opacity: 1; } 45% { opacity: .35; } 60%,100% { opacity: 1; } }
+      @keyframes px1 { 0% { opacity: 0; } 30% { opacity: 1; } 45% { opacity: .35; } 60%,100% { opacity: 1; } }
+      @keyframes px2 { 0% { opacity: 0; } 30% { opacity: 1; } 45% { opacity: .35; } 60%,100% { opacity: 1; } }
+      @keyframes px3 { 0% { opacity: 0; } 30% { opacity: 1; } 45% { opacity: .35; } 60%,100% { opacity: 1; } }
+      @keyframes ty6 { from { clip-path: inset(-8px 100% -8px -8px); } to { clip-path: inset(-8px -40px -8px -8px); } }
+      @keyframes ty7 { from { clip-path: inset(-8px 100% -8px -8px); } to { clip-path: inset(-8px -40px -8px -8px); } }
+      @keyframes p8 { from { opacity: 0; } to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+        .typed { clip-path: none !important; }
+        .pop { opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+  <rect width="560" height="404" rx="10" fill="#070d08"/>
+  <rect width="560" height="34" rx="10" fill="#0e1a11"/>
+  <rect y="24" width="560" height="10" fill="#0e1a11"/>
+  <circle cx="22" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="17" r="6" fill="#27c93f"/>
+  <text x="280.0" y="22" text-anchor="middle" class="k" textLength="235.2" lengthAdjust="spacing">tdphat@hcmc: ~ — zsh — 84×19</text>
+  <text x="28.0" y="64.0" class="g typed" textLength="260.4" lengthAdjust="spacing" style="clip-path: inset(-8px 100% -8px -8px); animation: ty1 0.87s steps(31) 0.20s forwards;">tdphat@hcmc:~$ ./boot --profile</text>
+  <text x="28.0" y="85.0" class="d typed" textLength="428.4" lengthAdjust="spacing" style="clip-path: inset(-8px 100% -8px -8px); animation: ty2 0.61s steps(51) 1.19s forwards;">[  OK  ] runtime .. typescript · go · ruby · python</text>
+  <text x="28.0" y="106.0" class="d typed" textLength="487.2" lengthAdjust="spacing" style="clip-path: inset(-8px 100% -8px -8px); animation: ty3 0.70s steps(58) 1.92s forwards;">[  OK  ] stack .... vue · react · nestjs · fastapi · rails</text>
+  <text x="28.0" y="127.0" class="d typed" textLength="394.8" lengthAdjust="spacing" style="clip-path: inset(-8px 100% -8px -8px); animation: ty4 0.56s steps(47) 2.74s forwards;">[  OK  ] data ..... postgres · redis · bigquery</text>
+  <text x="28.0" y="148.0" class="d typed" textLength="436.8" lengthAdjust="spacing" style="clip-path: inset(-8px 100% -8px -8px); animation: ty5 0.62s steps(52) 3.42s forwards;">[  OK  ] agents ... claude code · cursor · codex cli</text>
+  <g class="glow pop" fill="url(#pg)" style="opacity: 0; animation: px0 .45s linear 4.16s forwards;"><rect x="28" y="176" width="10" height="10"/><rect x="40" y="176" width="10" height="10"/><rect x="52" y="176" width="10" height="10"/><rect x="64" y="176" width="10" height="10"/><rect x="28" y="188" width="10" height="10"/><rect x="76" y="188" width="10" height="10"/><rect x="28" y="200" width="10" height="10"/><rect x="76" y="200" width="10" height="10"/><rect x="28" y="212" width="10" height="10"/><rect x="40" y="212" width="10" height="10"/><rect x="52" y="212" width="10" height="10"/><rect x="64" y="212" width="10" height="10"/><rect x="28" y="224" width="10" height="10"/><rect x="28" y="236" width="10" height="10"/><rect x="28" y="248" width="10" height="10"/></g>
+  <g class="glow pop" fill="url(#pg)" style="opacity: 0; animation: px1 .45s linear 4.34s forwards;"><rect x="100" y="176" width="10" height="10"/><rect x="148" y="176" width="10" height="10"/><rect x="100" y="188" width="10" height="10"/><rect x="148" y="188" width="10" height="10"/><rect x="100" y="200" width="10" height="10"/><rect x="148" y="200" width="10" height="10"/><rect x="100" y="212" width="10" height="10"/><rect x="112" y="212" width="10" height="10"/><rect x="124" y="212" width="10" height="10"/><rect x="136" y="212" width="10" height="10"/><rect x="148" y="212" width="10" height="10"/><rect x="100" y="224" width="10" height="10"/><rect x="148" y="224" width="10" height="10"/><rect x="100" y="236" width="10" height="10"/><rect x="148" y="236" width="10" height="10"/><rect x="100" y="248" width="10" height="10"/><rect x="148" y="248" width="10" height="10"/></g>
+  <g class="glow pop" fill="url(#pg)" style="opacity: 0; animation: px2 .45s linear 4.52s forwards;"><rect x="184" y="176" width="10" height="10"/><rect x="196" y="176" width="10" height="10"/><rect x="208" y="176" width="10" height="10"/><rect x="172" y="188" width="10" height="10"/><rect x="220" y="188" width="10" height="10"/><rect x="172" y="200" width="10" height="10"/><rect x="220" y="200" width="10" height="10"/><rect x="172" y="212" width="10" height="10"/><rect x="184" y="212" width="10" height="10"/><rect x="196" y="212" width="10" height="10"/><rect x="208" y="212" width="10" height="10"/><rect x="220" y="212" width="10" height="10"/><rect x="172" y="224" width="10" height="10"/><rect x="220" y="224" width="10" height="10"/><rect x="172" y="236" width="10" height="10"/><rect x="220" y="236" width="10" height="10"/><rect x="172" y="248" width="10" height="10"/><rect x="220" y="248" width="10" height="10"/></g>
+  <g class="glow pop" fill="url(#pg)" style="opacity: 0; animation: px3 .45s linear 4.70s forwards;"><rect x="244" y="176" width="10" height="10"/><rect x="256" y="176" width="10" height="10"/><rect x="268" y="176" width="10" height="10"/><rect x="280" y="176" width="10" height="10"/><rect x="292" y="176" width="10" height="10"/><rect x="268" y="188" width="10" height="10"/><rect x="268" y="200" width="10" height="10"/><rect x="268" y="212" width="10" height="10"/><rect x="268" y="224" width="10" height="10"/><rect x="268" y="236" width="10" height="10"/><rect x="268" y="248" width="10" height="10"/></g>
+  <text x="28.0" y="295.0" class="a typed glow" textLength="394.8" lengthAdjust="spacing" style="clip-path: inset(-8px 100% -8px -8px); animation: ty6 0.85s steps(47) 5.38s forwards;">Tran Dai Phat // Full-stack Engineer · 3+ years</text>
+  <text x="28.0" y="316.0" class="k typed" textLength="436.8" lengthAdjust="spacing" style="clip-path: inset(-8px 100% -8px -8px); animation: ty7 0.62s steps(52) 6.35s forwards;">Founding-team engineer @ UCTalent · Ho Chi Minh City</text>
+  <g class="pop" style="opacity: 0; animation: p8 .25s linear 7.09s forwards;"><text x="28.0" y="358.0" class="g" textLength="126.0" lengthAdjust="spacing" >tdphat@hcmc:~$ </text><rect class="cursor g glow" x="154.0" y="345" width="8.4" height="16"/></g>
+  <rect x="0" y="378" width="560" height="24" fill="#0b1510"/>
+  <polygon points="312.0,378 418.4,378 428.4,390.0 418.4,402 312.0,402" fill="#8fb59d"/>
+  <text x="322.0" y="394" class="s" textLength="86.4" lengthAdjust="spacing">tdphat.io.vn</text>
+  <polygon points="140.8,378 312.0,378 322.0,390.0 312.0,402 140.8,402" fill="#ffb000"/>
+  <text x="150.8" y="394" class="s" textLength="151.2" lengthAdjust="spacing">SURF 2024 · 1st prize</text>
+  <polygon points="63.2,378 140.8,378 150.8,390.0 140.8,402 63.2,402" fill="#4de1ff"/>
+  <text x="73.2" y="394" class="s" textLength="57.6" lengthAdjust="spacing">UCTalent</text>
+  <polygon points="0.0,378 63.2,378 73.2,390.0 63.2,402 0.0,402" fill="#39ff7a"/>
+  <text x="10.0" y="394" class="s" textLength="43.2" lengthAdjust="spacing">● main</text>
+  <rect width="560" height="404" rx="10" fill="url(#scan)" pointer-events="none"/>
+  <rect width="560" height="404" rx="10" fill="url(#vig)" pointer-events="none"/>
+  <rect width="560" height="404" rx="10" fill="#fff" opacity=".04" class="flick" pointer-events="none"/>
+  <rect x=".5" y=".5" width="559" height="403" rx="10" fill="none" stroke="#2a9d55" stroke-opacity=".45"/>
+</svg>

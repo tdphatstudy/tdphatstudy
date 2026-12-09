@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 536" width="600" height="536" role="img" aria-labelledby="t d">
+  <title id="t">git log — career timeline</title>
+  <desc id="d">Career timeline drawn as a git graph, newest first: UCTalent full-stack developer on the founding team (HEAD of main); Golden Owl Rails developer branch merged August 2025; full-time at UCTalent from June 2025; Product Hunt launch December 2024 to January 2025; First Prize at the Da Nang Innovation Startup Competition 2024, showcased at DAVAS 2024; joined UCTalent founding team in 2024; joined Golden Owl Solutions in July 2023; B.IT at Saigon University 2019 to 2023.</desc>
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="pg" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="304" y2="0">
+      <stop offset="0" stop-color="#39ff7a"/>
+      <stop offset="0.55" stop-color="#7dffb6"/>
+      <stop offset="1" stop-color="#4de1ff"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity="0.22"/>
+    </pattern>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="60%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.55"/>
+    </radialGradient>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; font-size: 14px; white-space: pre; }
+      .g { fill: #39ff7a; }  .d { fill: #2a9d55; }  .a { fill: #ffb000; }
+      .c { fill: #4de1ff; }   .k { fill: #6b8f77; } .v { fill: #a78bfa; }
+      .p { fill: #ff79c6; }   .s { font-size: 12px; font-weight: 700; fill: #06100a; }
+      .glow { filter: url(#glow); }
+      .cursor { animation: blink 1.05s steps(1) infinite; }
+      @keyframes blink { 0%,50% { opacity: 1; } 50.01%,100% { opacity: 0; } }
+      @keyframes flicker { 0%,100% { opacity: .035; } 50% { opacity: .06; } }
+      .flick { animation: flicker 4s ease-in-out infinite; }
+      @keyframes gr9 { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes gr10 { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes gr11 { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes gr12 { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes gr13 { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes gr14 { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes gr15 { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes gr16 { from { opacity: 0; } to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+        .typed { clip-path: none !important; }
+        .pop { opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+  <rect width="600" height="536" rx="10" fill="#070d08"/>
+  <rect width="600" height="34" rx="10" fill="#0e1a11"/>
+  <rect y="24" width="600" height="10" fill="#0e1a11"/>
+  <circle cx="22" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="17" r="6" fill="#27c93f"/>
+  <text x="300.0" y="22" text-anchor="middle" class="k" textLength="226.8" lengthAdjust="spacing">tdphat@hcmc: ~/career — git</text>
+  <line x1="44" y1="78" x2="44" y2="480" stroke="#39ff7a" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M44 480 C44 462 84 476 84 424 L84 200 C84 162 44 158 44 144" fill="none" stroke="#4de1ff" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="28.0" y="64.0" class="g" textLength="319.2" lengthAdjust="spacing" >$ git log --graph --decorate --oneline</text>
+  <g class="pop" style="opacity: 0; animation: gr9 .25s linear 0.40s forwards;"><circle cx="44" cy="88" r="6" fill="#070d08" stroke="#39ff7a" stroke-width="2.5"/><circle cx="44" cy="88" r="2.5" fill="#39ff7a"/><text x="124.0" y="92.0" class="a" textLength="117.6" lengthAdjust="spacing" >(HEAD -&gt; main)</text><text x="250.0" y="92.0" class="a" textLength="260.4" lengthAdjust="spacing" >UCTalent · Full-stack Developer</text><text x="124.0" y="111.0" class="k" textLength="369.6" lengthAdjust="spacing" >founding team · NestJS, FastAPI, React · GCP</text></g>
+  <g class="pop" style="opacity: 0; animation: gr10 .25s linear 0.75s forwards;"><circle cx="44" cy="144" r="6" fill="#070d08" stroke="#4de1ff" stroke-width="2.5"/><circle cx="44" cy="144" r="2.5" fill="#4de1ff"/><text x="124.0" y="148.0" class="a" textLength="58.8" lengthAdjust="spacing" >(merge)</text><text x="191.2" y="148.0" class="c" textLength="235.2" lengthAdjust="spacing" >Golden Owl · Rails Developer</text><text x="124.0" y="167.0" class="k" textLength="378.0" lengthAdjust="spacing" >Jul 2023 – Aug 2025 · web and mobile products</text></g>
+  <g class="pop" style="opacity: 0; animation: gr11 .25s linear 1.10s forwards;"><circle cx="44" cy="200" r="6" fill="#070d08" stroke="#39ff7a" stroke-width="2.5"/><circle cx="44" cy="200" r="2.5" fill="#39ff7a"/><text x="124.0" y="204.0" class="g" textLength="218.4" lengthAdjust="spacing" >Went full-time at UCTalent</text><text x="124.0" y="223.0" class="k" textLength="436.8" lengthAdjust="spacing" >Jun 2025 · backend, frontend, data, DevOps, security</text></g>
+  <g class="pop" style="opacity: 0; animation: gr12 .25s linear 1.45s forwards;"><circle cx="44" cy="256" r="6" fill="#070d08" stroke="#39ff7a" stroke-width="2.5"/><circle cx="44" cy="256" r="2.5" fill="#39ff7a"/><text x="124.0" y="260.0" class="a" textLength="159.6" lengthAdjust="spacing" >(tag: product-hunt)</text><text x="292.0" y="260.0" class="a" textLength="201.6" lengthAdjust="spacing" >Launched on Product Hunt</text><text x="124.0" y="279.0" class="k" textLength="403.2" lengthAdjust="spacing" >Dec 2024 – Jan 2025 · on-chain referral platform</text></g>
+  <g class="pop" style="opacity: 0; animation: gr13 .25s linear 1.80s forwards;"><circle cx="44" cy="312" r="6" fill="#070d08" stroke="#39ff7a" stroke-width="2.5"/><circle cx="44" cy="312" r="2.5" fill="#39ff7a"/><text x="124.0" y="316.0" class="a" textLength="92.4" lengthAdjust="spacing" >(SURF-2024)</text><text x="224.8" y="316.0" class="a" textLength="344.4" lengthAdjust="spacing" >First Prize · Da Nang Startup Competition</text><text x="124.0" y="335.0" class="k" textLength="369.6" lengthAdjust="spacing" >nearly 30 projects · showcased at DAVAS 2024</text></g>
+  <g class="pop" style="opacity: 0; animation: gr14 .25s linear 2.15s forwards;"><circle cx="44" cy="368" r="6" fill="#070d08" stroke="#39ff7a" stroke-width="2.5"/><circle cx="44" cy="368" r="2.5" fill="#39ff7a"/><text x="124.0" y="372.0" class="g" textLength="243.6" lengthAdjust="spacing" >Joined UCTalent founding team</text><text x="124.0" y="391.0" class="k" textLength="394.8" lengthAdjust="spacing" >2024 · referral-based tech recruitment platform</text></g>
+  <g class="pop" style="opacity: 0; animation: gr15 .25s linear 2.50s forwards;"><circle cx="84" cy="424" r="6" fill="#070d08" stroke="#4de1ff" stroke-width="2.5"/><circle cx="84" cy="424" r="2.5" fill="#4de1ff"/><text x="124.0" y="428.0" class="a" textLength="168.0" lengthAdjust="spacing" >(branch: golden-owl)</text><text x="300.4" y="428.0" class="c" textLength="226.8" lengthAdjust="spacing" >Joined Golden Owl Solutions</text><text x="124.0" y="447.0" class="k" textLength="378.0" lengthAdjust="spacing" >Jul 2023 · Ruby on Rails, React, React Native</text></g>
+  <g class="pop" style="opacity: 0; animation: gr16 .25s linear 2.85s forwards;"><circle cx="44" cy="480" r="6" fill="#070d08" stroke="#39ff7a" stroke-width="2.5"/><circle cx="44" cy="480" r="2.5" fill="#39ff7a"/><text x="124.0" y="484.0" class="a" textLength="50.4" lengthAdjust="spacing" >(root)</text><text x="182.8" y="484.0" class="k" textLength="201.6" lengthAdjust="spacing" >B.IT · Saigon University</text><text x="124.0" y="503.0" class="k" textLength="92.4" lengthAdjust="spacing" >2019 – 2023</text></g>
+  <rect width="600" height="536" rx="10" fill="url(#scan)" pointer-events="none"/>
+  <rect width="600" height="536" rx="10" fill="url(#vig)" pointer-events="none"/>
+  <rect width="600" height="536" rx="10" fill="#fff" opacity=".04" class="flick" pointer-events="none"/>
+  <rect x=".5" y=".5" width="599" height="535" rx="10" fill="none" stroke="#2a9d55" stroke-opacity=".45"/>
+</svg>
